@@ -22,12 +22,11 @@ Provide adjustable heating in six zones of a wearable garment, running for 5 hou
 [Show your calculation here: 3 zones × 5 W = 15 W, × 5 h = 75 Wh at full duty, adjusted for the duty cycle and boost-converter efficiency to ~35 Wh. Write out your real assumptions for duty cycle and efficiency.]
 
 ## Current Status
-- [x] LTspice model of the 6-zone system
 - [x] Battery sizing
-- [x] ESP32 prototype with thermistor sensing
-- [ ] Heater switching working from a 3.3 V gate signal (debugging)
-- [ ] Temperature control loop
-- [ ] Six-zone build and enclosure
+- [x] Breadboard prototype: single zone with ESP32, MOSFET, and thermistor
+- [ ] Fix MOSFET switching from a 3.3 V gate signal (in progress)
+- [ ] Control firmware (temperature sensing and PWM control)
+- [ ] Scale to six zones
 
 ## Debugging Log: MOSFET switching fault
 **Symptom:** the heater panel heats when wired directly to 5 V or through a drain-source bridge, but not when the gate is driven at 3.3 V from the ESP32, on two different MOSFETs.
