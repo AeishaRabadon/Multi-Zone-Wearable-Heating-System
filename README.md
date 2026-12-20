@@ -2,7 +2,7 @@
 
 A battery-powered wearable heating system with six independently switched heating zones. Each zone uses a carbon fiber heating panel switched by a MOSFET. An ESP32 is used as a test controller. **Status: in progress.**
 
-![Breadboard prototype](images/prototype.jpg)
+![Breadboard prototype](prototype.jpg)
 *Single-zone breadboard prototype: ESP32, MOSFET switch, and thermistor.*
 
 ## Goal
@@ -15,7 +15,7 @@ Provide adjustable heating across six zones of a wearable garment, running about
 - **Safety:** a thermal switch in series with each heater panel
 - **Power:** ~35 Wh battery (~9.5 Ah at 3.7 V), sized for 5 hours at 3 zones, accounting for duty cycle and boost-converter efficiency
 
-![Single-zone schematic](images/Handdrawnschematic.png)
+![Single-zone schematic](HanddrawnSchematic.jpg)
 *Schematic of one heating zone. D5 drives the MOSFET gate, and D34 reads the thermistor.*
 
 ## Battery Sizing
